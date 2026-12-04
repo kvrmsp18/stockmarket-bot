@@ -1,10 +1,10 @@
 {
   "state": "HEARTBEAT_ONLY",
   "message": "24/7 monitor heartbeat active; NSE market is closed or cycle is not scheduled",
-  "updated_at": "2026-12-04T15:31:09.567697+05:30",
+  "updated_at": "2026-12-05T00:24:33.270074+05:30",
   "source": "github-actions-monitor",
-  "hostname": "runnervm5g69j",
-  "workflow_run_id": "47311911093",
+  "hostname": "ip-10-0-133-12",
+  "workflow_run_id": "47402657176",
   "heartbeat_interval_seconds": 300,
   "is_persistent_worker": false,
   "market_open": false,
