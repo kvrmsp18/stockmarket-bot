@@ -1,11 +1,11 @@
 {
   "state": "RUNNING",
   "message": "24/7 scheduled monitor heartbeat is active",
-  "updated_at": "2026-12-17T07:59:24.084490+05:30",
+  "updated_at": "2026-12-17T14:15:17.900782+05:30",
   "source": "github-actions-scheduler",
-  "workflow_run_id": "49959666512",
+  "workflow_run_id": "50013216218",
   "event": "schedule",
-  "market_open": false,
+  "market_open": true,
   "scheduled_interval_seconds": 300,
   "paper_mode": true,
   "live_order_submission": false
