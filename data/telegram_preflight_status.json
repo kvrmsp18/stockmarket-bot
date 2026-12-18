@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T14:15:42.861102+05:30",
+  "updated_at": "2026-12-18T13:49:55.294642+05:30",
   "market_open": true,
   "source": "github-actions-telegram-preflight",
-  "workflow_run_id": "50013216218",
+  "workflow_run_id": "50255698028",
   "status": "FAILED",
   "message": "sendMessage HTTP 400: Bad Request: chat not found"
 }
